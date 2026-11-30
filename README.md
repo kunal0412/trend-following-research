@@ -46,6 +46,12 @@ this is not.
 
 Full tables: [results/REPORT.md](results/REPORT.md)
 
+## Also here: SPY intraday trend following with live paper trading
+
+[`spy-intraday/`](spy-intraday/) holds an intraday trend system on SPY (15-minute bars, EMA 100/200 with
+volatility and momentum filters, Kelly sizing) and the notebooks that run it as a paper-trading loop on the
+Alpaca API.
+
 ## The rules
 
 - **Entry** (signal on the close, filled at the next open): EMA 10 > EMA 50, close > EMA 200, close above the
