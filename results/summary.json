@@ -1,0 +1,262 @@
+{
+  "original": {
+    "trades": 87,
+    "win_rate": 0.31,
+    "cagr": 0.3085,
+    "sharpe": 0.71,
+    "max_dd": -0.1268
+  },
+  "steps": [
+    {
+      "label": "Original code, as reported",
+      "trades": 87,
+      "win": "31.0%",
+      "cagr": "30.9%",
+      "sharpe": "0.71",
+      "mdd": "-12.7%",
+      "lev": "unknown"
+    },
+    {
+      "label": "New engine, no cap, no costs",
+      "trades": 100,
+      "win": "16.0%",
+      "cagr": "-0.9%",
+      "sharpe": "0.01",
+      "mdd": "-49.7%",
+      "lev": "3.21x"
+    },
+    {
+      "label": "+ leverage capped at 2x",
+      "trades": 100,
+      "win": "23.0%",
+      "cagr": "0.7%",
+      "sharpe": "0.14",
+      "mdd": "-28.2%",
+      "lev": "1.86x"
+    },
+    {
+      "label": "+ costs and slippage",
+      "trades": 100,
+      "win": "22.0%",
+      "cagr": "0.1%",
+      "sharpe": "0.04",
+      "mdd": "-32.0%",
+      "lev": "1.85x"
+    },
+    {
+      "label": "Buy and hold S&P 500 (price only)",
+      "trades": 1,
+      "win": "",
+      "cagr": "6.1%",
+      "sharpe": "0.40",
+      "mdd": "-56.8%",
+      "lev": "1.00x"
+    }
+  ],
+  "split": "2018-05-21",
+  "split_rows": [
+    {
+      "label": "Full period",
+      "trades": 100,
+      "cagr": "0.1%",
+      "sharpe": "0.04",
+      "mdd": "-32.0%",
+      "exp": "+0.03",
+      "bh": "6.1%",
+      "bhs": "0.40",
+      "bhdd": "-56.8%"
+    },
+    {
+      "label": "In-sample",
+      "trades": 66,
+      "cagr": "-1.0%",
+      "sharpe": "-0.12",
+      "mdd": "-32.0%",
+      "exp": "-0.13",
+      "bh": "3.4%",
+      "bhs": "0.27",
+      "bhdd": "-56.8%"
+    },
+    {
+      "label": "Out-of-sample",
+      "trades": 34,
+      "cagr": "2.6%",
+      "sharpe": "0.34",
+      "mdd": "-14.5%",
+      "exp": "+0.35",
+      "bh": "12.3%",
+      "bhs": "0.69",
+      "bhdd": "-33.9%"
+    }
+  ],
+  "markets": [
+    {
+      "market": "S&P500",
+      "period": "2000\u20132026",
+      "trades": 100,
+      "win": "22.0%",
+      "exp": "+0.03",
+      "cagr": "0.1%",
+      "sharpe": "0.04",
+      "mdd": "-32.0%",
+      "expo": "14.6%",
+      "bh": "6.1%",
+      "bhs": "0.40"
+    },
+    {
+      "market": "NASDAQ",
+      "period": "2000\u20132026",
+      "trades": 141,
+      "win": "28.4%",
+      "exp": "-0.05",
+      "cagr": "-0.9%",
+      "sharpe": "-0.05",
+      "mdd": "-35.1%",
+      "expo": "16.4%",
+      "bh": "6.7%",
+      "bhs": "0.39"
+    },
+    {
+      "market": "DAX",
+      "period": "2000\u20132026",
+      "trades": 112,
+      "win": "25.9%",
+      "exp": "+0.01",
+      "cagr": "-0.1%",
+      "sharpe": "0.03",
+      "mdd": "-32.6%",
+      "expo": "13.6%",
+      "bh": "4.9%",
+      "bhs": "0.32"
+    },
+    {
+      "market": "FTSE100",
+      "period": "2000\u20132026",
+      "trades": 71,
+      "win": "14.1%",
+      "exp": "-0.51",
+      "cagr": "-2.7%",
+      "sharpe": "-0.52",
+      "mdd": "-50.7%",
+      "expo": "6.1%",
+      "bh": "1.8%",
+      "bhs": "0.19"
+    },
+    {
+      "market": "Nikkei225",
+      "period": "2000\u20132026",
+      "trades": 109,
+      "win": "22.9%",
+      "exp": "+0.07",
+      "cagr": "-0.0%",
+      "sharpe": "0.04",
+      "mdd": "-32.0%",
+      "expo": "10.9%",
+      "bh": "4.3%",
+      "bhs": "0.30"
+    },
+    {
+      "market": "NIFTY50",
+      "period": "2007\u20132026",
+      "trades": 80,
+      "win": "28.7%",
+      "exp": "+0.02",
+      "cagr": "-0.1%",
+      "sharpe": "0.02",
+      "mdd": "-26.3%",
+      "expo": "14.7%",
+      "bh": "9.5%",
+      "bhs": "0.55"
+    },
+    {
+      "market": "Gold",
+      "period": "2000\u20132026",
+      "trades": 106,
+      "win": "27.4%",
+      "exp": "+0.65",
+      "cagr": "4.2%",
+      "sharpe": "0.44",
+      "mdd": "-40.1%",
+      "expo": "10.0%",
+      "bh": "11.8%",
+      "bhs": "0.72"
+    },
+    {
+      "market": "Crude Oil (WTI)",
+      "period": "2000\u20132026",
+      "trades": 97,
+      "win": "14.4%",
+      "exp": "-0.51",
+      "cagr": "-4.0%",
+      "sharpe": "-0.35",
+      "mdd": "-66.7%",
+      "expo": "9.2%",
+      "bh": "4.4%",
+      "bhs": "0.31"
+    }
+  ],
+  "stop_sensitivity": [
+    {
+      "k": "1 ATR",
+      "trades": 100,
+      "win": "22.0%",
+      "cagr": "0.1%",
+      "sharpe": "0.04",
+      "mdd": "-32.0%",
+      "avg": "-0.04",
+      "pos": 5
+    },
+    {
+      "k": "1.5 ATR",
+      "trades": 85,
+      "win": "27.1%",
+      "cagr": "0.8%",
+      "sharpe": "0.13",
+      "mdd": "-22.3%",
+      "avg": "0.07",
+      "pos": 5
+    },
+    {
+      "k": "2 ATR",
+      "trades": 64,
+      "win": "31.2%",
+      "cagr": "0.9%",
+      "sharpe": "0.14",
+      "mdd": "-21.1%",
+      "avg": "0.14",
+      "pos": 5
+    },
+    {
+      "k": "3 ATR",
+      "trades": 41,
+      "win": "31.7%",
+      "cagr": "2.2%",
+      "sharpe": "0.27",
+      "mdd": "-23.4%",
+      "avg": "0.11",
+      "pos": 5
+    }
+  ],
+  "final": {
+    "trades": 100,
+    "win_rate": 0.22,
+    "exp_r": 0.030021135867156733,
+    "cagr": 0.0006003725991972075,
+    "sharpe": 0.044625261681337694,
+    "max_dd": -0.3199400699651811,
+    "exposure": 0.14575450280006055,
+    "avg_leverage": 1.8533068808259994
+  },
+  "ci_r": [
+    -0.2979049996097503,
+    0.39316892636251866
+  ],
+  "counters": {
+    "ambiguous_bars": 0,
+    "stop_gaps": 2,
+    "target_gaps": 0,
+    "capped_by_leverage": 145,
+    "skipped_zero_qty": 0,
+    "cancelled_at_session_end": 0
+  }
+}
