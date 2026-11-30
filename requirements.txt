@@ -1,4 +1,4 @@
-backtest-engine @ git+https://github.com/kunal0412/backtest-engine@v0.1.0
+backtest-engine @ git+https://github.com/kunal0412/backtest-engine@3ce48fe5cb9c5293b0ec8d453debe5e351fc5e8e
 numpy>=1.24
 pandas>=2.0
 matplotlib>=3.7
